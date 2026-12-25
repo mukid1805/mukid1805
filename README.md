@@ -136,7 +136,7 @@ Aerospace Engineer with an MSc in Astronautics and Space Engineering and a bache
 ## Beyond Engineering - Duolingo XP Heatmap
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mukid1805/DuoHM/main/heatmap-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mukid1805/DuoHM/main/heatmap-light.svg">
-  <img alt="Duolingo XP Heatmap" src="https://raw.githubusercontent.com/mukid1805/DuoHM/main/heatmap-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mukid1805/Publisher/main/duohm/heatmap-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mukid1805/Publisher/main/duohm/heatmap-light.svg">
+  <img alt="Duolingo XP Heatmap" src="https://raw.githubusercontent.com/mukid1805/Publisher/main/duohm/heatmap-light.svg">
 </picture>
